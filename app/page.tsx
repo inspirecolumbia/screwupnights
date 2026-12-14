@@ -16,13 +16,13 @@ type ShowState = "on-sale" | "soon" | "ended";
 const EVENT = {
   volume: "Vol. 02",
   // Start time not announced yet. Noon keeps the date right in Eastern time.
-  start: "2026-12-02T12:00:00-05:00",
+  start: "2027-01-27T12:00:00-05:00",
   // Doors time not announced yet. Set an ISO time here to show it.
   doors: null as string | null,
   venue: "TLC Sports Bar",
   city: "Columbia, SC",
   // Price is intentionally not shown on the page.
-  ticketUrl: "https://www.zeffy.com/en-US/ticketing/screwup-nights-december--2026",
+  ticketUrl: "https://www.zeffy.com/en-US/ticketing/screwup-nights-january--27",
   email: "screwupnights@inspirecolumbia.org",
 };
 
